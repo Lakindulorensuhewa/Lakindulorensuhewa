@@ -27,16 +27,16 @@
 <br/><br/>
 
 <!-- QUICK SECTION NAVIGATION -->
-<sub>
-  <a href="#01--about-me"><b>About</b></a> &nbsp;·&nbsp;
-  <a href="#02--technical-arsenal"><b>Tech Stack</b></a> &nbsp;·&nbsp;
-  <a href="#03--featured-projects"><b>Projects</b></a> &nbsp;·&nbsp;
-  <a href="#04--focus--engineering-ethos"><b>Focus</b></a> &nbsp;·&nbsp;
-  <a href="#05--github-overview"><b>GitHub</b></a> &nbsp;·&nbsp;
-  <a href="#06--services--brand"><b>Services</b></a> &nbsp;·&nbsp;
-  <a href="#07--gaming--creative-identity"><b>Gaming</b></a> &nbsp;·&nbsp;
-  <a href="#08--connect"><b>Connect</b></a>
-</sub>
+<p align="center">
+  <a href="#01--about-me"><img src="./assets/nav-about.svg" height="28" alt="01 About" /></a>&nbsp;
+  <a href="#02--technical-arsenal"><img src="./assets/nav-stack.svg" height="28" alt="02 Stack" /></a>&nbsp;
+  <a href="#03--featured-projects"><img src="./assets/nav-projects.svg" height="28" alt="03 Projects" /></a>&nbsp;
+  <a href="#04--focus--engineering-ethos"><img src="./assets/nav-focus.svg" height="28" alt="04 Focus" /></a>&nbsp;
+  <a href="#05--github-overview"><img src="./assets/nav-github.svg" height="28" alt="05 GitHub" /></a>&nbsp;
+  <a href="#06--services--brand"><img src="./assets/nav-services.svg" height="28" alt="06 Services" /></a>&nbsp;
+  <a href="#07--gaming--creative-identity"><img src="./assets/nav-gaming.svg" height="28" alt="07 Gaming" /></a>&nbsp;
+  <a href="#08--connect"><img src="./assets/nav-connect.svg" height="28" alt="08 Connect" /></a>
+</p>
 
 </div>
 
@@ -80,7 +80,7 @@
 
 <table>
   <tr>
-    <td width="62%" valign="top">
+    <td width="60%" valign="middle">
       <p>
         I'm <b>Lakindu Lorensuhewa</b>, a self-driven developer, founder, and freelancer based in <b>Piliyandala, Sri Lanka</b>. My work brings together practical software engineering, refined UI/UX design, and creative digital experiences.
       </p>
@@ -91,19 +91,8 @@
         <li><b>Brand:</b> Operating independently as <b>Lakindu Lorensuhewa — Software &amp; Digital Solutions</b>, turning ideas into structured, maintainable digital products.</li>
       </ul>
     </td>
-    <td width="38%" valign="top">
-
-```yaml
-name:     Lakindu Lorensuhewa
-brand:    Software & Digital Solutions
-gaming:   Lakoshi Gaming
-location: Piliyandala, Sri Lanka
-timezone: UTC+5:30
-focus:    Desktop · Web · Automation
-tagline:  Turning Ideas Into
-          Digital Solutions.
-```
-
+    <td width="40%" valign="middle" align="center">
+      <img src="./assets/identity-card.svg" width="100%" alt="Lakindu Lorensuhewa profile dossier card" />
     </td>
   </tr>
 </table>

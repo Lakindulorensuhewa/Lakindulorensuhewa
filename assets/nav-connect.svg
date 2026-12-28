@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 28" width="112" height="28" role="img" aria-label="08 CONNECT">
+  <rect x="0.75" y="0.75" width="110.5" height="26.5" rx="7" fill="#1E1415" stroke="#7E3030" stroke-width="1.2"/>
+  <rect x="0.75" y="7" width="2.4" height="14" rx="1.2" fill="#E8D29B"/>
+  <text x="13" y="18" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="10" font-weight="700" fill="#E8D29B" letter-spacing="0.4">08</text>
+  <line x1="31" y1="9" x2="31" y2="19" stroke="#30303B" stroke-width="1"/>
+  <text x="39" y="18" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="10" font-weight="600" fill="#EAEAEF" letter-spacing="0.9">CONNECT</text>
+</svg>
