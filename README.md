@@ -251,20 +251,17 @@ Only technologies supported by active projects, public repositories, or confirme
 
 <br/>
 
-<sub>
-  Stats reflect real public GitHub data for <code>@Lakindulorensuhewa</code>. If an external stats service is temporarily unavailable, visit <a href="https://github.com/Lakindulorensuhewa?tab=overview">GitHub Overview</a> directly.<br/>
-  A fixed automated contribution snake workflow is included at <code>.github/workflows/snake.yml</code>; once its first run publishes the <code>output</code> branch, uncomment the snake block in <code>README.md</code>.
-</sub>
-
-<!--
-UNCOMMENT AFTER .github/workflows/snake.yml RUNS AND CREATES THE `output` BRANCH:
-<br/><br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lakindulorensuhewa/Lakindulorensuhewa/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lakindulorensuhewa/Lakindulorensuhewa/output/github-contribution-grid-snake.svg" />
   <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Lakindulorensuhewa/Lakindulorensuhewa/output/github-contribution-grid-snake-dark.svg" />
 </picture>
--->
+
+<br/>
+
+<sub>
+  Stats reflect real public GitHub data for <code>@Lakindulorensuhewa</code>. If an external stats service is temporarily unavailable, visit <a href="https://github.com/Lakindulorensuhewa?tab=overview">GitHub Overview</a> directly.
+</sub>
 
 </div>
 
