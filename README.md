@@ -76,21 +76,39 @@
 
 ## `01` — About Me
 
-I'm **Lakindu Lorensuhewa**, a self-driven developer, founder, and freelancer based in **Piliyandala, Sri Lanka**. My work brings together practical software engineering, refined UI/UX design, and creative digital experiences.
-
-- **What I build:** Windows desktop applications for real-world environments, modern web platforms, Discord automation bots, and multiplayer game infrastructure.
-- **How I work:** Learn by shipping. I favor clear architecture, dependable offline-first behavior, and thoughtful design over unnecessary complexity.
-- **Beyond code:** Under **Lakoshi Gaming**, I explore Minecraft networks, gaming culture, and digital content creation — bringing systems thinking from game worlds into engineering.
-- **Brand:** Operating independently as **Lakindu Lorensuhewa — Software & Digital Solutions**, turning ideas into structured, maintainable digital products.
+> I'm **Lakindu Lorensuhewa**, a self-driven developer, founder, and freelancer based in **Piliyandala, Sri Lanka**.  
+> I design and build practical software — from offline Windows desktop applications and modern web platforms to Discord automation and multiplayer infrastructure.
 
 <br/>
 
-| Name | Brand | Gaming | Location | Timezone |
-| :---: | :---: | :---: | :---: | :---: |
-| **Lakindu Lorensuhewa** | Software &amp; Digital Solutions | **Lakoshi Gaming** | Piliyandala, Sri Lanka | UTC+5:30 |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><code>01</code> &nbsp;Software Engineering</h4>
+      <p>Desktop applications engineered for dependable, offline-first daily operation and real-world workflows — led by <b>Smart School Bell</b>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><code>02</code> &nbsp;Web &amp; UI/UX Craft</h4>
+      <p>Responsive, modern interfaces built with clean hierarchy, intentional dark/light readability, and fast production deployment.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><code>03</code> &nbsp;Automation &amp; Infrastructure</h4>
+      <p>Custom Discord bots, workflow automation, and multiplayer Minecraft server systems designed for stability and community scale.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><code>04</code> &nbsp;Founder &amp; Creator</h4>
+      <p>Building independently as <b>Software &amp; Digital Solutions</b> while exploring gaming, tech, and content creation under <b>Lakoshi Gaming</b>.</p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <sub><i>"Turning Ideas Into Digital Solutions."</i></sub>
+  <img src="https://img.shields.io/badge/BASED_IN-Piliyandala%2C_Sri_Lanka-111114?style=flat-square&labelColor=09090B" alt="Location" />
+  <img src="https://img.shields.io/badge/TIMEZONE-UTC%2B5%3A30-111114?style=flat-square&labelColor=09090B" alt="Timezone" />
+  <img src="https://img.shields.io/badge/BRAND-Software_%26_Digital_Solutions-C5A55A?style=flat-square&labelColor=09090B" alt="Brand" />
+  <img src="https://img.shields.io/badge/GAMING-Lakoshi_Gaming-B93838?style=flat-square&labelColor=09090B" alt="Gaming Brand" />
 </p>
 
 <br/>
