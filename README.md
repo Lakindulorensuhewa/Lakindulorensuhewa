@@ -26,14 +26,12 @@
 
 <br/><br/>
 
-<!-- QUICK SECTION NAVIGATION -->
+<!-- QUICK SECTION NAVIGATION (Single Line) -->
 <p align="center">
   <a href="#01--about-me"><img src="./assets/nav-about.svg" height="28" alt="01 About" /></a>&nbsp;
   <a href="#02--technical-arsenal"><img src="./assets/nav-stack.svg" height="28" alt="02 Stack" /></a>&nbsp;
   <a href="#03--featured-projects"><img src="./assets/nav-projects.svg" height="28" alt="03 Projects" /></a>&nbsp;
-  <a href="#04--focus--engineering-ethos"><img src="./assets/nav-focus.svg" height="28" alt="04 Focus" /></a>&nbsp;
   <a href="#05--github-overview"><img src="./assets/nav-github.svg" height="28" alt="05 GitHub" /></a>&nbsp;
-  <a href="#06--services--brand"><img src="./assets/nav-services.svg" height="28" alt="06 Services" /></a>&nbsp;
   <a href="#07--gaming--creative-identity"><img src="./assets/nav-gaming.svg" height="28" alt="07 Gaming" /></a>&nbsp;
   <a href="#08--connect"><img src="./assets/nav-connect.svg" height="28" alt="08 Connect" /></a>
 </p>
@@ -78,24 +76,22 @@
 
 ## `01` — About Me
 
-<table>
-  <tr>
-    <td width="60%" valign="middle">
-      <p>
-        I'm <b>Lakindu Lorensuhewa</b>, a self-driven developer, founder, and freelancer based in <b>Piliyandala, Sri Lanka</b>. My work brings together practical software engineering, refined UI/UX design, and creative digital experiences.
-      </p>
-      <ul>
-        <li><b>What I build:</b> Windows desktop applications for real-world environments, modern web platforms, Discord automation bots, and multiplayer game infrastructure.</li>
-        <li><b>How I work:</b> Learn by shipping. I favor clear architecture, dependable offline-first behavior, and thoughtful design over unnecessary complexity.</li>
-        <li><b>Beyond code:</b> Under <b>Lakoshi Gaming</b>, I explore Minecraft networks, gaming culture, and digital content creation — bringing systems thinking from game worlds into engineering.</li>
-        <li><b>Brand:</b> Operating independently as <b>Lakindu Lorensuhewa — Software &amp; Digital Solutions</b>, turning ideas into structured, maintainable digital products.</li>
-      </ul>
-    </td>
-    <td width="40%" valign="middle" align="center">
-      <img src="./assets/identity-card.svg" width="100%" alt="Lakindu Lorensuhewa profile dossier card" />
-    </td>
-  </tr>
-</table>
+I'm **Lakindu Lorensuhewa**, a self-driven developer, founder, and freelancer based in **Piliyandala, Sri Lanka**. My work brings together practical software engineering, refined UI/UX design, and creative digital experiences.
+
+- **What I build:** Windows desktop applications for real-world environments, modern web platforms, Discord automation bots, and multiplayer game infrastructure.
+- **How I work:** Learn by shipping. I favor clear architecture, dependable offline-first behavior, and thoughtful design over unnecessary complexity.
+- **Beyond code:** Under **Lakoshi Gaming**, I explore Minecraft networks, gaming culture, and digital content creation — bringing systems thinking from game worlds into engineering.
+- **Brand:** Operating independently as **Lakindu Lorensuhewa — Software & Digital Solutions**, turning ideas into structured, maintainable digital products.
+
+<br/>
+
+| Name | Brand | Gaming | Location | Timezone |
+| :---: | :---: | :---: | :---: | :---: |
+| **Lakindu Lorensuhewa** | Software &amp; Digital Solutions | **Lakoshi Gaming** | Piliyandala, Sri Lanka | UTC+5:30 |
+
+<p align="center">
+  <sub><i>"Turning Ideas Into Digital Solutions."</i></sub>
+</p>
 
 <br/>
 
