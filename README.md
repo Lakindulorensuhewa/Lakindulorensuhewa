@@ -24,6 +24,20 @@
 </a>
 <img src="https://komarev.com/ghpvc/?username=Lakindulorensuhewa&style=flat-square&color=27272F&label=Profile+Views&labelColor=09090B" alt="Profile Views" />
 
+<br/><br/>
+
+<!-- QUICK SECTION NAVIGATION -->
+<sub>
+  <a href="#01--about-me"><b>About</b></a> &nbsp;·&nbsp;
+  <a href="#02--technical-arsenal"><b>Tech Stack</b></a> &nbsp;·&nbsp;
+  <a href="#03--featured-projects"><b>Projects</b></a> &nbsp;·&nbsp;
+  <a href="#04--focus--engineering-ethos"><b>Focus</b></a> &nbsp;·&nbsp;
+  <a href="#05--github-overview"><b>GitHub</b></a> &nbsp;·&nbsp;
+  <a href="#06--services--brand"><b>Services</b></a> &nbsp;·&nbsp;
+  <a href="#07--gaming--creative-identity"><b>Gaming</b></a> &nbsp;·&nbsp;
+  <a href="#08--connect"><b>Connect</b></a>
+</sub>
+
 </div>
 
 <br/>
@@ -31,7 +45,7 @@
 <!-- HERO IDENTITY SPLIT -->
 <table>
   <tr>
-    <td width="200" align="center" valign="middle">
+    <td width="205" align="center" valign="middle">
       <a href="https://lakindulorensuhewa.com">
         <img src="./assets/profile-picture.png" width="156" height="156" alt="Lakindu Lorensuhewa" />
       </a>
@@ -43,7 +57,7 @@
       <p><b>Full-Stack Developer · Software Developer · Founder · Freelancer · Creative Developer · Gamer &amp; Content Creator</b></p>
       <p>
         Building software. Exploring technology. Creating possibilities.<br/>
-        From offline Windows desktop applications to modern web platforms, Discord automation, and multiplayer infrastructure — focused on practical software that solves real problems.
+        From offline Windows desktop applications to modern web platforms, Discord automation, and multiplayer infrastructure — focused on practical software engineered to work reliably in the real world.
       </p>
       <p>
         <i>"Gaming is my passion, coding is my craft, success is my goal."</i>
@@ -64,12 +78,35 @@
 
 ## `01` — About Me
 
-I'm **Lakindu Lorensuhewa**, a self-driven developer, founder, and freelancer based in **Piliyandala, Sri Lanka**. My work sits at the intersection of practical software engineering, clean UI/UX design, and creative digital experiences.
+<table>
+  <tr>
+    <td width="62%" valign="top">
+      <p>
+        I'm <b>Lakindu Lorensuhewa</b>, a self-driven developer, founder, and freelancer based in <b>Piliyandala, Sri Lanka</b>. My work brings together practical software engineering, refined UI/UX design, and creative digital experiences.
+      </p>
+      <ul>
+        <li><b>What I build:</b> Windows desktop applications for real-world environments, modern web platforms, Discord automation bots, and multiplayer game infrastructure.</li>
+        <li><b>How I work:</b> Learn by shipping. I favor clear architecture, dependable offline-first behavior, and thoughtful design over unnecessary complexity.</li>
+        <li><b>Beyond code:</b> Under <b>Lakoshi Gaming</b>, I explore Minecraft networks, gaming culture, and digital content creation — bringing systems thinking from game worlds into engineering.</li>
+        <li><b>Brand:</b> Operating independently as <b>Lakindu Lorensuhewa — Software &amp; Digital Solutions</b>, turning ideas into structured, maintainable digital products.</li>
+      </ul>
+    </td>
+    <td width="38%" valign="top">
 
-- **What I build:** Desktop applications for real-world environments, modern web platforms, Discord automation bots, and multiplayer game infrastructure.
-- **How I work:** Learn by shipping. I prefer thoughtful architecture, clear user experience, and dependable offline-first or production-ready software over unnecessary complexity.
-- **Beyond code:** Under **Lakoshi Gaming**, I explore gaming, Minecraft networks, and digital content creation — bringing the same curiosity and systems thinking from game worlds into software engineering.
-- **Brand:** I operate independently as **Lakindu Lorensuhewa — Software & Digital Solutions**, turning ideas into structured, maintainable digital products.
+```yaml
+name:     Lakindu Lorensuhewa
+brand:    Software & Digital Solutions
+gaming:   Lakoshi Gaming
+location: Piliyandala, Sri Lanka
+timezone: UTC+5:30
+focus:    Desktop · Web · Automation
+tagline:  Turning Ideas Into
+          Digital Solutions.
+```
+
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -77,7 +114,7 @@ I'm **Lakindu Lorensuhewa**, a self-driven developer, founder, and freelancer ba
 
 ## `02` — Technical Arsenal
 
-Only technologies supported by active projects, public repositories, or confirmed project stacks are listed below.
+Technologies backed by active projects, public releases, or verified production builds.
 
 <table>
   <tr>
@@ -90,7 +127,7 @@ Only technologies supported by active projects, public repositories, or confirme
         <img src="https://img.shields.io/badge/CSS3-18181D?style=flat-square&logo=css3&logoColor=F4F4F6" alt="CSS3" />
         <img src="https://img.shields.io/badge/SQL-18181D?style=flat-square&logo=sqlite&logoColor=C5A55A" alt="SQL" />
       </p>
-      <sub>Core languages across web, desktop, and database-driven tools.</sub>
+      <sub>Core languages across web, desktop, and database-driven software.</sub>
     </td>
     <td width="33%" valign="top">
       <h4>Web &amp; Frontend</h4>
@@ -99,7 +136,7 @@ Only technologies supported by active projects, public repositories, or confirme
         <img src="https://img.shields.io/badge/Vite-18181D?style=flat-square&logo=vite&logoColor=C5A55A" alt="Vite" />
         <img src="https://img.shields.io/badge/Tailwind_CSS-18181D?style=flat-square&logo=tailwindcss&logoColor=F4F4F6" alt="Tailwind CSS" />
       </p>
-      <sub>Verified in <a href="https://lakindulorensuhewa.com">lakindulorensuhewa.com</a> production build.</sub>
+      <sub>Verified in the live <a href="https://lakindulorensuhewa.com">lakindulorensuhewa.com</a> build.</sub>
     </td>
     <td width="33%" valign="top">
       <h4>Backend &amp; Automation</h4>
@@ -121,7 +158,7 @@ Only technologies supported by active projects, public repositories, or confirme
         <img src="https://img.shields.io/badge/SQLite-18181D?style=flat-square&logo=sqlite&logoColor=F4F4F6" alt="SQLite" />
         <img src="https://img.shields.io/badge/NAudio-18181D?style=flat-square&logoColor=C44545" alt="NAudio" />
       </p>
-      <sub>Smart School Bell stack (source repository is private; public installers verified).</sub>
+      <sub>Smart School Bell stack (source repo private; Windows installers public).</sub>
     </td>
     <td width="33%" valign="top">
       <h4>Tools &amp; Deployment</h4>
@@ -139,7 +176,7 @@ Only technologies supported by active projects, public repositories, or confirme
         <img src="https://img.shields.io/badge/Minecraft_Networks-18181D?style=flat-square&logo=minecraft&logoColor=C5A55A" alt="Minecraft Networks" />
         <img src="https://img.shields.io/badge/Server_Admin-18181D?style=flat-square&logoColor=F4F4F6" alt="Server Administration" />
       </p>
-      <sub>Applied in building and operating the PrimeLandMC multiplayer community.</sub>
+      <sub>Applied in designing and managing the PrimeLandMC community network.</sub>
     </td>
   </tr>
 </table>
@@ -158,15 +195,26 @@ Only technologies supported by active projects, public repositories, or confirme
       </a>
       <br/><br/>
       <b>Offline Automatic School Bell Software for Windows 10 &amp; 11</b><br/>
-      Automates weekly timetables with unlimited bells, CSV import/export, separate Alert/Fire/Manual WAV &amp; MP3 audio, speaker device selection with fallback, holiday rules, Owner &amp; Viewer roles with recovery PIN, audit logs, system health checks, watchdog recovery, and automated backups.
-      <br/><br/>
+      Built for reliable daily school operations without needing an internet connection.
+      <ul>
+        <li>Unlimited timetable bells (Mon–Sun) with CSV import/export</li>
+        <li>Separate Alert, Fire &amp; Manual WAV/MP3 audio with device fallback</li>
+        <li>Owner &amp; Viewer roles, Recovery PIN, and filterable audit logs</li>
+        <li>Health checks, watchdog recovery, system tray &amp; auto-backups</li>
+      </ul>
       <b>Stack:</b> <code>C#</code> · <code>.NET 8</code> · <code>WPF</code> · <code>MVVM</code> · <code>SQLite</code> · <code>NAudio</code> <sup>*</sup><br/>
-      <b>Status:</b> Active — Latest public release <b>v3.1.2</b> (Dec 2026)
+      <br/>
+      <a href="https://github.com/Lakindulorensuhewa/Smart-School-Bell-Releases/releases/latest">
+        <img src="https://img.shields.io/github/v/release/Lakindulorensuhewa/Smart-School-Bell-Releases?style=flat-square&label=Latest%20Release&color=C5A55A&labelColor=09090B" alt="Latest Release" />
+      </a>
+      <a href="https://github.com/Lakindulorensuhewa/Smart-School-Bell-Releases/releases">
+        <img src="https://img.shields.io/github/downloads/Lakindulorensuhewa/Smart-School-Bell-Releases/total?style=flat-square&label=Downloads&color=B93838&labelColor=09090B" alt="Total Downloads" />
+      </a>
       <br/><br/>
       <a href="https://schoolbell.lakindulorensuhewa.com"><b>Website ↗</b></a> &nbsp;·&nbsp;
       <a href="https://github.com/Lakindulorensuhewa/Smart-School-Bell-Releases"><b>Public Releases ↗</b></a> &nbsp;·&nbsp;
       <a href="https://github.com/Lakindulorensuhewa/Smart-School-Bell-Releases/releases/latest"><b>Download Setup ↗</b></a>
-      <br/><sub><sup>*</sup> Source code is private; public Windows installers and documentation are published on GitHub.</sub>
+      <br/><sub><sup>*</sup> Source code is private; signed public installers and docs are hosted on GitHub.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://primelandmc.net">
@@ -174,8 +222,12 @@ Only technologies supported by active projects, public repositories, or confirme
       </a>
       <br/><br/>
       <b>Minecraft Multiplayer Survival Network</b><br/>
-      A Sri Lankan community-driven Minecraft network founded and managed by Lakindu Lorensuhewa, focused on multiplayer gameplay experiences, server administration, and network infrastructure.
-      <br/><br/>
+      A Sri Lankan community-driven Minecraft network founded and managed by Lakindu Lorensuhewa.
+      <ul>
+        <li>Custom survival multiplayer gameplay and community structure</li>
+        <li>Server administration and network configuration</li>
+        <li>Brand, web presence, and community update channels</li>
+      </ul>
       <b>Focus:</b> <code>Minecraft Server Dev</code> · <code>Network Admin</code> · <code>Community Systems</code><br/>
       <b>Server Address:</b> <code>play.primelandmc.net</code><br/>
       <b>Status:</b> Temporarily paused (29 Jul 2026) due to running costs — planned to reopen.
@@ -190,8 +242,11 @@ Only technologies supported by active projects, public repositories, or confirme
       </a>
       <br/><br/>
       <b>Lakindu Lorensuhewa — Software &amp; Digital Solutions</b><br/>
-      My personal developer portfolio and digital solutions platform showcasing projects, identity, and direct contact channels in a dark editorial layout.
-      <br/><br/>
+      My personal developer portfolio and digital solutions platform showcasing work, identity, and direct contact channels in a refined dark interface.
+      <ul>
+        <li>Modern SPA architecture built for responsive desktop &amp; mobile UX</li>
+        <li>Deployed on custom domain with fast edge hosting</li>
+      </ul>
       <b>Verified Stack:</b> <code>React</code> · <code>Vite</code> · <code>Tailwind CSS</code> · <code>Vercel</code><br/>
       <b>Status:</b> Live production website
       <br/><br/>
@@ -204,8 +259,11 @@ Only technologies supported by active projects, public repositories, or confirme
       </a>
       <br/><br/>
       <b>Discord Automation &amp; Community Utilities</b><br/>
-      A suite of free Discord bots built under the Lakoshi identity, including <b>Lakoshi's Music</b> for audio streaming and <b>Lakoshi's Entry</b> for server management and customized welcome cards.
-      <br/><br/>
+      A collection of free Discord bots built under the Lakoshi identity for community servers.
+      <ul>
+        <li><b>Lakoshi's Music:</b> Audio and music streaming bot</li>
+        <li><b>Lakoshi's Entry:</b> Server management &amp; custom welcome cards</li>
+      </ul>
       <b>Focus:</b> <code>Node.js</code> · <code>JavaScript</code> · <code>Discord Bots</code><br/>
       <b>Status:</b> Built for community Discord ecosystems
       <br/><br/>
@@ -219,48 +277,68 @@ Only technologies supported by active projects, public repositories, or confirme
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
-## `04` — Focus & Direction
+## `04` — Focus & Engineering Ethos
 
-| Category | Areas | Status |
-| :--- | :--- | :--- |
-| **Desktop Software** | Smart School Bell updates, offline reliability, Windows automation | Active |
-| **Web Development** | Full-stack web platforms, React/Vite interfaces, refined UI/UX | Active |
-| **Automation & Tooling** | Discord bots, workflow scripting, practical community utilities | Ongoing |
-| **Game Infrastructure** | PrimeLandMC multiplayer architecture and future reopening plans | Paused |
-| **Creative Tech** | Brand systems, SVG engineering, interactive digital products | Ongoing |
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h4>Offline-First Reliability</h4>
+      <sub>Practical software designed to recover cleanly, preserve data, and keep working when connectivity drops.</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h4>Editorial Design Craft</h4>
+      <sub>Clean hierarchy, dark/light clarity, and cohesive visual branding across apps, web, and graphics.</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h4>Systems Thinking</h4>
+      <sub>From desktop schedulers and Discord bots to multiplayer networks — structured for long-term maintainability.</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+| Area | Current Focus | Status |
+| :--- | :--- | :---: |
+| **Desktop Software** | Smart School Bell updates, offline reliability &amp; Windows automation | `Active` |
+| **Web Development** | Full-stack web platforms, React/Vite interfaces &amp; refined UI/UX | `Active` |
+| **Automation & Tooling** | Discord bots, workflow scripting &amp; community utilities | `Ongoing` |
+| **Creative Tech** | Brand systems, SVG engineering &amp; interactive digital products | `Ongoing` |
+| **Game Infrastructure** | PrimeLandMC multiplayer architecture &amp; future reopening plans | `Paused` |
 
 <br/>
 
 <img src="./assets/section-divider.svg" width="100%" alt="" />
 
-## `05` — GitHub Analytics
+## `05` — GitHub Overview
 
 <div align="center">
 
-<!-- Streak Stats (Verified live HTTP 200) -->
-<a href="https://github.com/Lakindulorensuhewa">
-  <img src="https://streak-stats.demolab.com?user=Lakindulorensuhewa&hide_border=false&background=0E0E12&border=27272F&stroke=27272F&ring=C5A55A&fire=B93838&currStreakNum=F4F4F6&sideNums=F4F4F6&currStreakLabel=C5A55A&sideLabels=9E9EA8&dates=777784&border_radius=12" alt="Lakindu Lorensuhewa GitHub Streak" />
+<!-- Live Verified Public Metrics Strip -->
+<a href="https://github.com/Lakindulorensuhewa?tab=repositories">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FLakindulorensuhewa&query=%24.public_repos&style=for-the-badge&label=Public%20Repos&color=27272F&labelColor=09090B" alt="Public Repositories" />
+</a>
+<a href="https://github.com/Lakindulorensuhewa?tab=followers">
+  <img src="https://img.shields.io/github/followers/Lakindulorensuhewa?style=for-the-badge&label=Followers&color=B93838&labelColor=09090B" alt="GitHub Followers" />
+</a>
+<a href="https://github.com/Lakindulorensuhewa/Smart-School-Bell-Releases/releases/latest">
+  <img src="https://img.shields.io/github/v/release/Lakindulorensuhewa/Smart-School-Bell-Releases?style=for-the-badge&label=SSB%20Release&color=C5A55A&labelColor=09090B" alt="Smart School Bell Latest Release" />
+</a>
+<a href="https://github.com/Lakindulorensuhewa/Smart-School-Bell-Releases/releases">
+  <img src="https://img.shields.io/github/downloads/Lakindulorensuhewa/Smart-School-Bell-Releases/total?style=for-the-badge&label=SSB%20Downloads&color=18181D&labelColor=09090B" alt="Smart School Bell Downloads" />
 </a>
 
 <br/><br/>
 
-<!-- Contribution Activity Graph (Verified live HTTP 200) -->
+<!-- Public Streak Widget -->
 <a href="https://github.com/Lakindulorensuhewa">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Lakindulorensuhewa&bg_color=0E0E12&color=9E9EA8&line=C5A55A&point=B93838&area=true&area_color=B93838&title_color=F4F4F6&border_color=27272F&custom_title=Contribution%20Activity&radius=12" width="100%" alt="GitHub Contribution Activity Graph" />
+  <img src="https://streak-stats.demolab.com?user=Lakindulorensuhewa&hide_border=false&background=0E0E12&border=27272F&stroke=27272F&ring=C5A55A&fire=B93838&currStreakNum=F4F4F6&sideNums=F4F4F6&currStreakLabel=C5A55A&sideLabels=9E9EA8&dates=777784&border_radius=12" alt="Lakindu Lorensuhewa Public GitHub Streak" />
 </a>
 
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lakindulorensuhewa/Lakindulorensuhewa/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lakindulorensuhewa/Lakindulorensuhewa/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Lakindulorensuhewa/Lakindulorensuhewa/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-<br/>
+<br/><br/>
 
 <sub>
-  Stats reflect real public GitHub data for <code>@Lakindulorensuhewa</code>. If an external stats service is temporarily unavailable, visit <a href="https://github.com/Lakindulorensuhewa?tab=overview">GitHub Overview</a> directly.
+  <b>Note:</b> Most active development (Smart School Bell source, portfolio, and Discord bots) lives in <b>private repositories</b>, so external GitHub widgets only reflect public repository data. View the real contribution calendar directly on my <a href="https://github.com/Lakindulorensuhewa?tab=overview">GitHub Profile Overview</a>.
 </sub>
 
 </div>
@@ -329,14 +407,22 @@ Open to software development collaborations, freelance projects, and thoughtful 
 
 <div align="center">
 
+<p>
+  <a href="https://lakindulorensuhewa.com"><img src="https://img.shields.io/badge/Website-C5A55A?style=for-the-badge&logo=googlechrome&logoColor=09090B" alt="Website" /></a>
+  <a href="mailto:contact@lakindulorensuhewa.com"><img src="https://img.shields.io/badge/Email-B93838?style=for-the-badge&logo=gmail&logoColor=F4F4F6" alt="Email" /></a>
+  <a href="https://wa.me/94712357033"><img src="https://img.shields.io/badge/WhatsApp-18181D?style=for-the-badge&logo=whatsapp&logoColor=C5A55A" alt="WhatsApp" /></a>
+  <a href="https://github.com/Lakindulorensuhewa"><img src="https://img.shields.io/badge/GitHub-18181D?style=for-the-badge&logo=github&logoColor=F4F4F6" alt="GitHub" /></a>
+  <a href="https://www.youtube.com/@lakoshigaming"><img src="https://img.shields.io/badge/YouTube-18181D?style=for-the-badge&logo=youtube&logoColor=C44545" alt="YouTube" /></a>
+</p>
+
 | Platform | Details | Action |
 | :---: | :--- | :---: |
-| **Portfolio** | `lakindulorensuhewa.com` | <a href="https://lakindulorensuhewa.com"><img src="https://img.shields.io/badge/Visit_Website-C5A55A?style=flat-square&logo=googlechrome&logoColor=09090B" alt="Visit Portfolio Website" /></a> |
-| **Email** | `contact@lakindulorensuhewa.com` | <a href="mailto:contact@lakindulorensuhewa.com"><img src="https://img.shields.io/badge/Send_Email-B93838?style=flat-square&logo=gmail&logoColor=F4F4F6" alt="Send Email" /></a> |
-| **WhatsApp** | `0712357033` (Sri Lanka) | <a href="https://wa.me/94712357033"><img src="https://img.shields.io/badge/Message-18181D?style=flat-square&logo=whatsapp&logoColor=C5A55A" alt="WhatsApp" /></a> |
+| **Portfolio** | `lakindulorensuhewa.com` | <a href="https://lakindulorensuhewa.com"><b>Visit ↗</b></a> |
+| **Email** | `contact@lakindulorensuhewa.com` | <a href="mailto:contact@lakindulorensuhewa.com"><b>Send Email ↗</b></a> |
+| **WhatsApp** | `0712357033` (Sri Lanka) | <a href="https://wa.me/94712357033"><b>Message ↗</b></a> |
 | **Discord** | Username: `lakoshigaming` | `Add by username` |
-| **GitHub** | `github.com/Lakindulorensuhewa` | <a href="https://github.com/Lakindulorensuhewa"><img src="https://img.shields.io/badge/GitHub-18181D?style=flat-square&logo=github&logoColor=F4F4F6" alt="GitHub Profile" /></a> |
-| **YouTube** | `@lakoshigaming` | <a href="https://www.youtube.com/@lakoshigaming"><img src="https://img.shields.io/badge/Subscribe-18181D?style=flat-square&logo=youtube&logoColor=C44545" alt="YouTube Channel" /></a> |
+| **GitHub** | `github.com/Lakindulorensuhewa` | <a href="https://github.com/Lakindulorensuhewa"><b>Profile ↗</b></a> |
+| **YouTube** | `@lakoshigaming` | <a href="https://www.youtube.com/@lakoshigaming"><b>Subscribe ↗</b></a> |
 
 <br/>
 
