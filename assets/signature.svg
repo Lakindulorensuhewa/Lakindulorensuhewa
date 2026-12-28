@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 92" width="240" role="img" aria-label="Lakindu Lorensuhewa signature mark">
+  <defs>
+    <linearGradient id="sigGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F4F4F6"/>
+      <stop offset="72%" stop-color="#E5E5EA"/>
+      <stop offset="100%" stop-color="#C5A55A"/>
+    </linearGradient>
+    <linearGradient id="sigUnderline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B93838"/>
+      <stop offset="55%" stop-color="#C5A55A"/>
+      <stop offset="100%" stop-color="#C5A55A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sigShimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C5A55A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="sigClip">
+      <rect x="1" y="1" width="358" height="90" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#sigClip)">
+    <!-- Subtle obsidian signature plate -->
+    <rect x="1" y="1" width="358" height="90" rx="12" fill="#0F0F13"/>
+
+    <!-- Gentle ambient sheen -->
+    <rect x="-120" y="0" width="90" height="92" fill="url(#sigShimmer)">
+      <animate attributeName="x" values="-120;420;420" keyTimes="0;0.35;1" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Corner registration mark -->
+    <path d="M 14 26 L 14 14 L 26 14" fill="none" stroke="#B93838" stroke-width="1.2" opacity="0.7"/>
+    <path d="M 334 78 L 346 78 L 346 66" fill="none" stroke="#C5A55A" stroke-width="1.2" opacity="0.6"/>
+
+    <!-- Static base calligraphic wordmark (100% crisp at t=0 and reduced-motion) -->
+    <text x="180" y="48" text-anchor="middle"
+          font-family="'Segoe Script','Brush Script MT','Lucida Handwriting','Apple Chancery','Snell Roundhand',Georgia,serif"
+          font-size="31" font-style="italic" font-weight="500" letter-spacing="0.4" fill="url(#sigGrad)">
+      Lakindu L.
+    </text>
+
+    <!-- Subtle gold flourish underline -->
+    <path d="M 52 62 Q 178 54 308 62" fill="none" stroke="url(#sigUnderline)" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Tiny editorial label centered below flourish -->
+    <text x="180" y="80" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="8.5" letter-spacing="2.4" fill="#777784">SRI LANKA <tspan fill="#C5A55A">·</tspan> LK</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="358.5" height="90.5" rx="12" fill="none" stroke="#27272F" stroke-width="1.2"/>
+</svg>

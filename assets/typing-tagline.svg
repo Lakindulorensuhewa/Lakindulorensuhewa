@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 46" width="100%" role="img" aria-label="Animated tagline cycling through developer identity statements">
+  <defs>
+    <linearGradient id="pillBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E0E12"/>
+      <stop offset="50%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#0E0E12"/>
+    </linearGradient>
+
+    <clipPath id="clip1">
+      <rect x="46" y="0" height="46" width="690">
+        <animate attributeName="width" values="690;690;0;0;690" keyTimes="0;0.19;0.24;0.96;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip2">
+      <rect x="46" y="0" height="46" width="0">
+        <animate attributeName="width" values="0;0;690;690;0;0" keyTimes="0;0.25;0.33;0.46;0.50;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip3">
+      <rect x="46" y="0" height="46" width="0">
+        <animate attributeName="width" values="0;0;690;690;0;0" keyTimes="0;0.50;0.58;0.71;0.75;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip4">
+      <rect x="46" y="0" height="46" width="0">
+        <animate attributeName="width" values="0;0;690;690;0" keyTimes="0;0.75;0.83;0.96;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Container Pill -->
+  <rect x="1" y="1" width="778" height="44" rx="10" fill="url(#pillBg)" stroke="#27272F" stroke-width="1.2"/>
+
+  <!-- Left terminal accent -->
+  <circle cx="24" cy="23" r="4" fill="#B93838">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="36" y="27.5" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="13.5" font-weight="700" fill="#C5A55A">&gt;</text>
+
+  <!-- Cycling Messages -->
+  <g font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="13.5" font-weight="500" letter-spacing="0.4" fill="#F4F4F6">
+    <g clip-path="url(#clip1)">
+      <text x="54" y="28">Building software. Exploring technology. Creating possibilities.</text>
+    </g>
+    <g clip-path="url(#clip2)">
+      <text x="54" y="28">Turning Ideas Into Digital Solutions. <tspan fill="#C5A55A">// Lakindu Lorensuhewa</tspan></text>
+    </g>
+    <g clip-path="url(#clip3)">
+      <text x="54" y="28">Desktop Systems · Full-Stack Web · Automation · Infrastructure</text>
+    </g>
+    <g clip-path="url(#clip4)">
+      <text x="54" y="28">Gaming is my passion, coding is my craft, success is my goal.</text>
+    </g>
+  </g>
+
+  <!-- Right blinking indicator cursor -->
+  <rect x="748" y="15" width="7" height="16" rx="1" fill="#C5A55A">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.49;0.5;0.99;1" dur="1.05s" repeatCount="indefinite"/>
+  </rect>
+</svg>

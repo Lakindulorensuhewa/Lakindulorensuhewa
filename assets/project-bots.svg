@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 144" width="100%" role="img" aria-label="Lakoshi's Bots Discord automation graphic">
+  <defs>
+    <linearGradient id="btBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E0E12"/>
+      <stop offset="100%" stop-color="#17161C"/>
+    </linearGradient>
+    <radialGradient id="btGlow" cx="85%" cy="50%" r="46%">
+      <stop offset="0%" stop-color="#B93838" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#B93838" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="btClip">
+      <rect x="0" y="0" width="560" height="144" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#btClip)">
+    <rect width="560" height="144" fill="url(#btBg)"/>
+    <rect width="560" height="144" fill="url(#btGlow)"/>
+
+    <!-- Top accent rail -->
+    <rect x="0" y="0" width="560" height="2" fill="#C5A55A" opacity="0.65"/>
+
+    <!-- Index & Label -->
+    <text x="26" y="34" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="10.5" letter-spacing="2" fill="#C5A55A">PROJECT 04</text>
+    <g transform="translate(122, 22)">
+      <rect x="0" y="0" width="114" height="18" rx="9" fill="#1C1C23" stroke="#363642" stroke-width="1"/>
+      <circle cx="11" cy="9" r="2.8" fill="#C5A55A">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="20" y="12.5" font-family="'JetBrains Mono',Consolas,monospace" font-size="9" fill="#D4D4DC" letter-spacing="0.5">DISCORD BOTS</text>
+    </g>
+
+    <!-- Title -->
+    <text x="26" y="72" font-family="'Segoe UI',-apple-system,Arial,sans-serif" font-size="25" font-weight="700" fill="#F4F4F6">Lakoshi's Bots</text>
+    <text x="26" y="96" font-family="'Segoe UI',-apple-system,Arial,sans-serif" font-size="12.5" fill="#9E9EA8">Community Automation · Music &amp; Welcome Utilities</text>
+
+    <!-- Sub-tags -->
+    <g transform="translate(26, 108)" font-family="'JetBrains Mono',Consolas,monospace" font-size="10">
+      <rect x="0" y="0" width="118" height="22" rx="5" fill="#131318" stroke="#2D2D38" stroke-width="1"/>
+      <text x="10" y="14.5" fill="#D4D4DC">Lakoshi's Music</text>
+
+      <rect x="128" y="0" width="118" height="22" rx="5" fill="#131318" stroke="#2D2D38" stroke-width="1"/>
+      <text x="10" y="14.5" transform="translate(128, 0)" fill="#D4D4DC">Lakoshi's Entry</text>
+    </g>
+
+    <!-- Right Animated Audio Equalizer Bars -->
+    <g transform="translate(432, 102)">
+      <rect x="0" y="-22" width="8" height="22" rx="3" fill="#C5A55A">
+        <animate attributeName="height" values="18;46;24;54;18" dur="1.9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-18;-46;-24;-54;-18" dur="1.9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="16" y="-44" width="8" height="44" rx="3" fill="#F4F4F6" opacity="0.88">
+        <animate attributeName="height" values="42;20;56;28;42" dur="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-42;-20;-56;-28;-42" dur="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="32" y="-32" width="8" height="32" rx="3" fill="#B93838">
+        <animate attributeName="height" values="28;58;16;46;28" dur="2.1s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-28;-58;-16;-46;-28" dur="2.1s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="48" y="-50" width="8" height="50" rx="3" fill="#C5A55A" opacity="0.9">
+        <animate attributeName="height" values="50;22;40;18;50" dur="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-50;-22;-40;-18;-50" dur="1.7s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="64" y="-26" width="8" height="26" rx="3" fill="#F4F4F6" opacity="0.7">
+        <animate attributeName="height" values="24;48;30;16;24" dur="2.2s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-24;-48;-30;-16;-24" dur="2.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="80" y="-36" width="8" height="36" rx="3" fill="#B93838" opacity="0.85">
+        <animate attributeName="height" values="36;18;50;26;36" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="-36;-18;-50;-26;-36" dur="1.8s" repeatCount="indefinite"/>
+      </rect>
+      <line x1="-8" y1="6" x2="96" y2="6" stroke="#2D2D38" stroke-width="1"/>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="558.5" height="142.5" rx="12" fill="none" stroke="#27272F" stroke-width="1.2"/>
+</svg>

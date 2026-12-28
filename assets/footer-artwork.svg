@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 164" width="100%" role="img" aria-label="Lakindu Lorensuhewa footer — Turning Ideas Into Digital Solutions">
+  <defs>
+    <linearGradient id="fBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C0C0F"/>
+      <stop offset="50%" stop-color="#111114"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <radialGradient id="fGlow" cx="50%" cy="100%" r="55%">
+      <stop offset="0%" stop-color="#C5A55A" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#B93838" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fRail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#27272F" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#B93838" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#C5A55A" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#B93838" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#27272F" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="1" y="1" width="1198" height="162" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect x="0" y="0" width="1200" height="164" fill="url(#fBg)"/>
+    <rect x="0" y="0" width="1200" height="164" fill="url(#fGlow)"/>
+
+    <!-- Subtle perspective grid lines on bottom -->
+    <g stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="1">
+      <line x1="600" y1="164" x2="80" y2="112"/>
+      <line x1="600" y1="164" x2="260" y2="112"/>
+      <line x1="600" y1="164" x2="440" y2="112"/>
+      <line x1="600" y1="164" x2="600" y2="112"/>
+      <line x1="600" y1="164" x2="760" y2="112"/>
+      <line x1="600" y1="164" x2="940" y2="112"/>
+      <line x1="600" y1="164" x2="1120" y2="112"/>
+    </g>
+
+    <!-- Top glowing rail -->
+    <rect x="0" y="0" width="1200" height="1.8" fill="url(#fRail)"/>
+    <rect x="-80" y="0" width="80" height="2" fill="#E8D29B" opacity="0.8">
+      <animate attributeName="x" from="-80" to="1280" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Center Monogram Dot -->
+    <g transform="translate(600, 34)">
+      <polygon points="0,-13 11,-6.5 11,6.5 0,13 -11,6.5 -11,-6.5" fill="#151519" stroke="#C5A55A" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="2.8" fill="#B93838">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Editorial Quote & Brand -->
+    <text x="600" y="76" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" letter-spacing="0.3" fill="#F4F4F6">
+      Turning Ideas Into Digital Solutions.
+    </text>
+
+    <text x="600" y="102" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="12" letter-spacing="0.8" fill="#9E9EA8">
+      "Gaming is my passion, coding is my craft, success is my goal."
+    </text>
+
+    <line x1="360" y1="120" x2="840" y2="120" stroke="#27272F" stroke-width="1"/>
+
+    <text x="600" y="142" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,monospace" font-size="10.5" letter-spacing="2.2" fill="#777784">
+      LAKINDU LORENSUHEWA  <tspan fill="#C5A55A">·</tspan>  LAKOSHI GAMING  <tspan fill="#C5A55A">·</tspan>  SRI LANKA (LK)
+    </text>
+
+    <!-- Bottom corner accents -->
+    <path d="M 24 140 L 24 148 L 36 148" fill="none" stroke="#B93838" stroke-width="1.3" opacity="0.7"/>
+    <path d="M 1176 140 L 1176 148 L 1164 148" fill="none" stroke="#C5A55A" stroke-width="1.3" opacity="0.7"/>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="162.5" rx="14" fill="none" stroke="#27272F" stroke-width="1.5"/>
+</svg>
